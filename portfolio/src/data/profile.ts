@@ -37,11 +37,11 @@ export const profile = {
 
 export const contactActions = [
   { icon: addIcon, label: "View LinkedIn", href: "https://www.linkedin.com/in/russel-rome-nadales-a15940381/", external: true,},
-  { icon: favoriteIcon, label: "View GitHub", href: "#projects" },
+  { icon: favoriteIcon, label: "View GitHub", href: "https://github.com/ai-weskr404", external: true,},
   { icon: messageIcon, label: "Send Email", href: 'mailto:${email}?subject=?{emailSubject}&body=${emailBody}',},
   { icon: forwardIcon, label: "Share Portfolio", href: "#contact" },
   { icon: instantMessageIcon, label: "Download Resume", href: "/assets/[RESUME] - RUSSEL ROME NADALES.pdf" },
-  { icon: blockIcon, label: "Block User", href: "https://github.com/ai-weskr404", external: true,},
+  { icon: blockIcon, label: "Block User", href: "#null"},
   { icon: groupIcon, label: "View Projects", href: "#projects" },
   { icon: reportIcon, label: "Contact Details", href: "#contact" },
 ];

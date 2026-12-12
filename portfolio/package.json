@@ -12,7 +12,8 @@
   "dependencies": {
     "famfamfam-silk": "^1.0.0",
     "react": "^19.1.1",
-    "react-dom": "^19.1.1"
+    "react-dom": "^19.1.1",
+    "react-router-dom": "^7.18.7"
   },
   "devDependencies": {
     "@types/react": "^19.1.10",

@@ -461,4 +461,14 @@ input:focus-visible {
   .navbar {
     line-height: 2;
   }
+  
+  .page-content {
+  min-width: 0;
+  }
+
+  .navbar a.active {
+    color: #ffcc00;
+    font-weight: bold;
+    text-decoration: underline;
+  }
 }

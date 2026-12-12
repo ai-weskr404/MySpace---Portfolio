@@ -1,23 +1,37 @@
-import SiteHeader from "./components/SiteHeader";
-import SiteNavigation from "./components/SiteNavigation";
-import ProfileSidebar from "./components/ProfileSidebar";
+import {
+  BrowserRouter,
+  Navigate,
+  Route,
+  Routes,
+} from "react-router-dom";
+
+import SiteLayout from "./components/SiteLayout";
 import PortfolioMain from "./components/PortfolioMain";
+
+import AboutPage from "./pages/AboutPage";
+import ProjectsPage from "./pages/ProjectsPage";
+import SkillsPage from "./pages/SkillsPage";
+import ResumePage from "./pages/ResumePage";
+import BlogPage from "./pages/BlogPage";
+import ContactPage from "./pages/ContactPage";
+
 import "./styles/style.css";
 
 export default function App() {
   return (
-    <div className="container">
-      <SiteHeader />
-      <SiteNavigation />
-
-      <main className="profile-grid">
-        <ProfileSidebar />
-        <PortfolioMain />
-      </main>
-
-      <footer className="page-footer">
-        © {new Date().getFullYear()} Russel Rome Felicano Nadales. Built with React, TypeScript, and CSS.
-      </footer>
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route element={<SiteLayout />}>
+          <Route index element={<PortfolioMain />} />
+          <Route path="/about" element={<AboutPage />} />
+          <Route path="/projects" element={<ProjectsPage />} />
+          <Route path="/skills" element={<SkillsPage />} />
+          <Route path="/resume" element={<ResumePage />} />
+          <Route path="/blog" element={<BlogPage />} />
+          <Route path="/contact" element={<ContactPage />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
   );
 }

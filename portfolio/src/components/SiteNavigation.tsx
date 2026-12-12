@@ -1,20 +1,22 @@
+import { NavLink } from "react-router-dom";
+
 const navigationItems = [
-  ["Home", "#home"],
-  ["About", "#about"],
-  ["Projects", "#projects"],
-  ["Skills", "#skills"],
-  ["Resume", "/assets/resume.pdf"],
-  ["Blog", "#blog"],
-  ["Contact", "#contact"],
-] as const;
+  { label: "Home", to: "/", end: true },
+  { label: "About", to: "/about" },
+  { label: "Projects", to: "/projects" },
+  { label: "Skills", to: "/skills" },
+  { label: "Resume", to: "/resume" },
+  { label: "Blog", to: "/blog" },
+  { label: "Contact", to: "/contact" },
+];
 
 export default function SiteNavigation() {
   return (
     <>
       <nav className="navbar" aria-label="Main navigation">
-        {navigationItems.map(([label, href], index) => (
-          <span key={label}>
-            <a href={href}>{label}</a>
+        {navigationItems.map((item, index) => (
+          <span key={item.label}>
+            <NavLink to={item.to} end={item.end}>{item.label}</NavLink>
             {index < navigationItems.length - 1 && " | "}
           </span>
         ))}

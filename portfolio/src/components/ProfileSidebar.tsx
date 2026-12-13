@@ -7,12 +7,11 @@ export default function ProfileSidebar() {
       <h1 className="profile-name">{profile.shortName}</h1>
 
       <div className="basic-info">
-        <div className="profile-pic" role="img" aria-label="Profile photo placeholder">
-          [Profile Photo]
-          <br />
-          130 × 130
-        </div>
-
+        <img
+          className="profile-pic"
+          src="/assets/photos/profile.jpg"
+          alt="Portrait of Russel Rome Nadales"
+        />
         <div className="bio-details">
           <p>“{profile.tagline}”</p>
           <p>

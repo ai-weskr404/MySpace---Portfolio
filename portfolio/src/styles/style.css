@@ -50,17 +50,32 @@ input:focus-visible {
   border: 0;
 }
 
-.container {
-  max-width: 800px;
+/* Full-page shell */
+
+.site-shell {
+  display: flex;
   min-height: 100vh;
+  flex-direction: column;
+  background-color: #e5e5e5;
+}
+
+/* White 800px portfolio container */
+
+.container {
+  display: flex;
+  width: 100%;
+  max-width: 800px;
+  min-height: 0;
   margin: 0 auto;
+  flex: 1 0 auto;
+  flex-direction: column;
   background-color: #ffffff;
   border-right: 1px solid #cccccc;
-  border-bottom: 1px solid #cccccc;
   border-left: 1px solid #cccccc;
 }
 
 /* Top Header and Search */
+
 .top-header {
   display: flex;
   align-items: center;
@@ -106,6 +121,7 @@ input:focus-visible {
 }
 
 /* Navigation */
+
 .navbar {
   padding: 5px 15px;
   border-top: 1px solid #99ccff;
@@ -126,13 +142,20 @@ input:focus-visible {
   color: #003399;
 }
 
+.navbar a.active {
+  color: #ffcc00;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
 /* Construction marquee */
+
 .construction-marquee {
   margin-top: 10px;
   overflow: hidden;
   border-bottom: 1px solid #ff0000;
   background-color: #ff0000;
-  color: #fff;
+  color: #ffffff;
   white-space: nowrap;
 }
 
@@ -144,8 +167,8 @@ input:focus-visible {
 
 .construction-marquee-track span {
   padding: 4px 48px;
-  color: #fff;
-  font-family: Arial;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
   font-size: 10px;
   font-weight: bold;
   letter-spacing: 0.08em;
@@ -175,12 +198,21 @@ input:focus-visible {
 }
 
 /* Two-column profile layout */
+
 .profile-grid {
   display: grid;
+  flex: 1 1 auto;
   grid-template-columns: 300px minmax(0, 1fr);
   gap: 15px;
   padding: 15px;
+  align-content: start;
 }
+
+.page-content {
+  min-width: 0;
+}
+
+/* Profile information */
 
 .profile-name {
   margin-bottom: 10px;
@@ -206,6 +238,12 @@ input:focus-visible {
   color: #555555;
   font-size: 10px;
   text-align: center;
+}
+
+img.profile-pic {
+  display: block;
+  object-fit: cover;
+  object-position: center;
 }
 
 .bio-details p {
@@ -243,6 +281,7 @@ input:focus-visible {
 }
 
 /* Blue and orange profile boxes */
+
 .box-blue {
   margin-bottom: 15px;
   border: 1px solid #6699cc;
@@ -268,6 +307,7 @@ input:focus-visible {
 }
 
 /* Contact box */
+
 .contact-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -296,6 +336,7 @@ input:focus-visible {
 }
 
 /* Portfolio URL */
+
 .url-box {
   margin-bottom: 15px;
   padding: 6px 8px;
@@ -304,6 +345,7 @@ input:focus-visible {
 }
 
 /* Interests table */
+
 .interests-table {
   width: 100%;
   border-collapse: collapse;
@@ -328,6 +370,7 @@ input:focus-visible {
 }
 
 /* Right column */
+
 .extended-network {
   margin-bottom: 15px;
   padding: 15px;
@@ -365,6 +408,7 @@ input:focus-visible {
 }
 
 /* Top 8 projects */
+
 .friend-count {
   padding: 8px 10px 0;
   font-weight: bold;
@@ -414,15 +458,56 @@ input:focus-visible {
   margin-bottom: 0;
 }
 
-.page-footer {
-  padding: 12px 15px;
-  border-top: 1px solid #cccccc;
-  color: #555555;
+/* Full-width footer background */
+
+.site-footer {
+  width: 100%;
+  min-height: 64px;
+  margin: 0;
+  padding: 0;
+  flex-shrink: 0;
+  background-color: #e5e5e5 !important;
+  color: #000000;
   font-size: 10px;
-  text-align: center;
 }
 
-/* Responsive fallback */
+.footer-inner {
+  width: 100%;
+  max-width: 800px;
+  min-height: 63px;
+  margin: 0 auto;
+  padding: 9px 0 3px;
+  text-align: center;
+  background-color: #e5e5e5;
+}
+
+.footer-links {
+  display: block;
+  width: 100%;
+  margin: 0 0 25px;
+  padding: 0;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.footer-links a {
+  color: #003399;
+  font-weight: normal;
+  text-decoration: underline;
+}
+
+.footer-links a:hover {
+  color: #cc0000;
+}
+
+.footer-copyright {
+  margin: 0;
+  text-align: center;
+  font-weight: normal;
+}
+
+/* Responsive layout */
+
 @media (max-width: 720px) {
   .profile-grid {
     grid-template-columns: 1fr;
@@ -430,6 +515,16 @@ input:focus-visible {
 
   .top8-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-inner {
+    padding-right: 8px;
+    padding-left: 8px;
+  }
+
+  .footer-links {
+    white-space: normal;
+    line-height: 1.8;
   }
 }
 
@@ -460,15 +555,5 @@ input:focus-visible {
 
   .navbar {
     line-height: 2;
-  }
-  
-  .page-content {
-  min-width: 0;
-  }
-
-  .navbar a.active {
-    color: #ffcc00;
-    font-weight: bold;
-    text-decoration: underline;
   }
 }

@@ -1,3 +1,7 @@
+import "./music-player/css/app.css";
+import "./styles/style.css";
+import "./styles/music-player-overrides.css";
+
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import App from "./App";

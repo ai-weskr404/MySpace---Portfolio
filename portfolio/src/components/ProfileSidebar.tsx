@@ -1,5 +1,6 @@
 import { interests, profile } from "../data/profile";
 import ContactBox from "./ContactBox";
+import MusicPlayer from "./MusicPlayer";
 
 export default function ProfileSidebar() {
   return (
@@ -41,6 +42,8 @@ export default function ProfileSidebar() {
         <br />
         {profile.portfolioUrl}
       </div>
+
+      <MusicPlayer />
 
       <section className="box-blue" id="skills">
         <div className="box-blue-header">{profile.shortName}'s Interests</div>

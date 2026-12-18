@@ -5,7 +5,7 @@ export default function SiteHeader() {
     <header className="top-header">
       <div className="logo">
         MySpace.com
-        <span>a place for projects</span>
+        <span>a place for my projects</span>
       </div>
 
       <form className="search-bar" onSubmit={(event) => event.preventDefault()}>

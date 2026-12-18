@@ -1,0 +1,156 @@
+/* Compact MySpace player for the 300px left sidebar.
+   This file must load after the original player app.css. */
+
+.profile-grid,
+.profile-grid > *,
+.profile-grid .left-col {
+  min-width: 0;
+}
+
+.profile-grid #song-player,
+.profile-grid #song-player.mono {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 0 15px !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+.profile-grid #song-player *,
+.profile-grid #song-player *::before,
+.profile-grid #song-player *::after {
+  box-sizing: border-box;
+}
+
+.profile-grid #song-player .control-container {
+  display: grid !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  min-height: 75px !important;
+  grid-template-columns: 58px minmax(0, 1fr) !important;
+  grid-template-rows: 75px !important;
+  overflow: hidden !important;
+}
+
+.profile-grid #song-player .amplitude-play-pause.mono {
+  width: 58px !important;
+  min-width: 58px !important;
+  max-width: 58px !important;
+  height: 75px !important;
+  max-height: 75px !important;
+  position: relative !important;
+  top: 0 !important;
+  left: 0 !important;
+}
+
+.profile-grid #song-player button.player.mono {
+  width: 50px !important;
+  height: 50px !important;
+  margin: 12px 4px !important;
+  position: relative !important;
+  top: 0 !important;
+  left: 0 !important;
+}
+
+.profile-grid #song-player .meta-container {
+  width: auto !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  margin: 8px 4px 8px 3px !important;
+  padding: 4px !important;
+  overflow: hidden !important;
+}
+
+.profile-grid #song-player #song-meta {
+  display: flex !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 3px;
+  overflow: hidden !important;
+}
+
+.profile-grid #song-player .meta-left {
+  display: flex !important;
+  flex: 1 1 auto !important;
+  width: auto !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  align-items: center !important;
+  overflow: hidden !important;
+}
+
+.profile-grid #song-player img.album {
+  width: 34px !important;
+  height: 34px !important;
+  flex: 0 0 34px !important;
+}
+
+.profile-grid #song-player .song-text {
+  flex: 1 1 auto !important;
+  width: auto !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  margin-left: 4px !important;
+  overflow: hidden !important;
+}
+
+.profile-grid #song-player .song-name,
+.profile-grid #song-player span[data-amplitude-song-info="name"],
+.profile-grid #song-player span[data-amplitude-song-info="artist"] {
+  display: block !important;
+  max-width: 100% !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  white-space: nowrap !important;
+}
+
+.profile-grid #song-player span[data-amplitude-song-info="name"] {
+  font-size: 10px !important;
+}
+
+.profile-grid #song-player span[data-amplitude-song-info="artist"],
+.profile-grid #song-player .time-container {
+  font-size: 9px !important;
+}
+
+.profile-grid #song-player .mmp-eq-container {
+  width: 32px !important;
+  min-width: 32px !important;
+  max-width: 32px !important;
+  flex: 0 0 32px !important;
+  margin: 0 !important;
+  overflow: hidden !important;
+}
+
+.profile-grid #song-player .mmp-eq-container img {
+  display: block;
+  width: 32px !important;
+  max-width: 32px !important;
+  height: auto !important;
+}
+
+.profile-grid #song-player .eq-paused {
+  display: block !important;
+}
+
+.profile-grid #song-player .eq-playing {
+  display: none !important;
+}
+
+.profile-grid #song-player:has(
+  .amplitude-play-pause.amplitude-playing
+) .eq-paused {
+  display: none !important;
+}
+
+.profile-grid #song-player:has(
+  .amplitude-play-pause.amplitude-playing
+) .eq-playing {
+  display: block !important;
+}

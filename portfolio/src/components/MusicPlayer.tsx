@@ -46,15 +46,7 @@ export default function MyspaceMusicPlayer() {
               aria-label="Play or pause music"
             >
               <i className="icon-pause mono" aria-hidden="true" />
-              <i
-                className="icon-pause mono shadow"
-                aria-hidden="true"
-              />
               <i className="icon-play mono" aria-hidden="true" />
-              <i
-                className="icon-play mono shadow"
-                aria-hidden="true"
-              />
             </button>
           </div>
 

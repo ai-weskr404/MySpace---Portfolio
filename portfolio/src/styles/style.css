@@ -458,6 +458,18 @@ img.profile-pic {
   margin-bottom: 0;
 }
 
+.route-content {
+  /* Allow routed pages to shrink within the flex layout and provide a consistent page gutter. */
+  min-width: 0;
+  flex: 1 1 auto;
+  padding: 15px;
+}
+
+.route-content > .home-page {
+  /* The home page uses the full routed area, offsetting the shared page padding. */
+  margin: -15px;
+}
+
 /* Full-width footer background */
 
 .site-footer {
